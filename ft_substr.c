@@ -13,19 +13,16 @@
 #include "libft.h"
 
 /**
- * ft_substr - Returns a substring from a string.
- * @s: The original string.
- * @start: Starting index of the substring (0-based).
- * @len: Maximum length of the substring.
- * 
- * Notes:
- * - Never pass negative numbers to len as size_t will convert it to
- *   a massive positive number.
- * - If start >= length of s, returns an empty string.
- * - If len is longer than the remaining string, it will be truncated.
- * 
- * Return: Pointer to the newly allocated substring, or NULL if allocation
- * fails.
+ * @brief Create a substring from a string.
+ *
+ * @param s     Source string.
+ * @param start Starting index (0-based).
+ * @param len   Maximum number of characters to copy.
+ *
+ * @return Newly allocated substring, or NULL on allocation failure.
+ *
+ * @note If start >= strlen(s), an empty string is returned.
+ * @note If len exceeds the remaining characters, it will be truncated.
  */
 
 char	*ft_substr(char const *s, unsigned int start, size_t len)
